@@ -663,7 +663,7 @@ export default function AIChat() {
   };
 
   return (
-    <div className="fixed  bottom-18 md:bottom-6 right-6 z-50">
+    <div className="fixed  bottom-18 md:bottom-5 right-5 z-50 flex flex-col items-end mr-2">
 
       {/* CHAT BOX */}
       {open && (
@@ -754,13 +754,13 @@ export default function AIChat() {
       {/* FLOATING BUTTON */}
       <button
         onClick={toggleChat}
-        className=" relative w-10 h-10 sm:w-[50px] sm:h-[50px] rounded-full flex items-center justify-center text-white text-3xl sm:text-[26px]
+        className=" relative w-10 h-10 sm:w-[40px] sm:h-[40px] rounded-full flex items-center justify-center text-white text-2xl sm:text-[22px]
                 bg-gradient-to-br from-pink-500 via-violet-500 to-indigo-500 bg-[length:200%_200%]
 
                      animate-gradientShift animate-float3D animate-glowPulse animate-ripple  backdrop-blur-xl  border border-white/20
                  transition-all duration-300  hover:scale-110 hover:rotate-6  active:scale-90  cursor-pointer "
       >
-        <span className="pointer-events-none absolute inset-[-6px] rounded-full border-2 border-dashed border-white/60 animate-rotateBorder" />
+        <span className="pointer-events-none absolute inset-[-5px] rounded-full border-2 border-dashed border-white/60 animate-rotateBorder" />
 
         {/* glow */}
         <span className="pointer-events-none absolute inset-0 rounded-full bg-white/10 blur-xl opacity-70" />

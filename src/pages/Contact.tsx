@@ -2,7 +2,7 @@ import { FaGithub, FaLinkedin, FaYoutube } from "react-icons/fa";
 import { MdEmail, MdLocationOn } from "react-icons/md";
 import { FiPhone } from "react-icons/fi";
 import contectBg from "../assets/contectbg.png";
-import heroImg from "../assets/hero.png";
+import heroImg from "../assets/upper.png";
 import { useState } from "react";
 import toast, { Toaster } from "react-hot-toast";
 

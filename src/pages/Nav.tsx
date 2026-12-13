@@ -1,4 +1,4 @@
-import heroImg from "../assets/hero.png";
+import heroImg from "../assets/upper.png";
 import { motion } from "framer-motion";
 export default function Nav() {
   const navVariant = {

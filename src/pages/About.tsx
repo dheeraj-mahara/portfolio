@@ -1,7 +1,7 @@
 import { SiReact, SiTypescript, SiTailwindcss, SiNodedotjs, SiExpress, SiMongodb, } from "react-icons/si";
 import { FaCode, FaServer, FaHandSparkles } from "react-icons/fa";
 import { motion } from "framer-motion";
-import heroImg from "../assets/hero.png";
+import heroImg from "../assets/upper.png";
 import aboutBg from "../assets/aboutbg.png";
 
 const skills = [

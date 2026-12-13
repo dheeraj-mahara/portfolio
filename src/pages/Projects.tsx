@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import projectBg from "../assets/projectbg.png";
-import portfoiliImg from "../assets/portfolio.png";
+import portfoiliImg from "../assets/home.png";
 import gameImg from "../assets/snake.png";
 import chatAppImg from "../assets/chat.png";
 import kiddo from "../assets/kiddo.png";
@@ -206,7 +206,7 @@ export default function Projects() {
                           <span className="absolute -left-62 top-0 w-62 h-full bg-gradient-to-r from-yellow-300 via-white/50 to-yellow-300 opacity-30 transform -skew-x-12 translate-x-0 group-hover:translate-x-96 transition-transform duration-700"></span>
                         </button>
                         {/* Github Button */}
-                        <button
+                        {/* <button
                           onClick={() => window.open(project.github, "_blank")}
                           className="cursor-pointer relative w-[40%] py-1 px-4 rounded-lg text-white text-sm bg-gray-900 border border-gray-700 overflow-hidden group"
                         >
@@ -215,7 +215,7 @@ export default function Projects() {
                           </span>
                           <span className="absolute inset-0 bg-white/5 rounded-xl scale-0 group-hover:scale-150 transition-transform duration-500 origin-center"></span>
                           <span className="absolute -left-62 top-0 w-62 h-full bg-gradient-to-r from-green-400 via-white/50 to-green-400 opacity-20 transform -skew-x-12 translate-x-0 group-hover:translate-x-96 transition-transform duration-700"></span>
-                        </button>
+                        </button> */}
                       </>
 
                     ) : (

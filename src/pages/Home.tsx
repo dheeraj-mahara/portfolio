@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { TypeAnimation } from "react-type-animation";
 import { motion } from "framer-motion";
-import heroImg from "../assets/hero.png";
+import heroImg from "../assets/me.png";
 import heroBg from "../assets/herobg.png";
 
 
